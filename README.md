@@ -21,19 +21,27 @@ The information in the repository README file will be used to automatically upda
 | [Study title]      | A meaningful title of the research project.            
 | Study status badge | A badge indicating the study status. See [below](#study-status) for valid options. |
 | Next Steps |  What needs to be done next and what is the time expected |
+| Research Question | A brief description of the research question being addressed. |
+
 | Analytics use case | One or more analytics use cases included in the study (in a comma-separated list). See [below](#analytics-use-cases) for valid options. |
 | Study type | The type of study. See [below](#study-types) for valid options. |
 | Tags | Zero, one, or more additional keywords that can be used to filter the list of studies. The list of tags is not restricted, but be conservative in making up new tags. For example: `EHDEN` to identify studies that are part of the [EHDEN project](https://www.ehden.eu/). |
 | Study lead | The name of the study lead.|
 | Study lead forums tag | The OHDSI forums tag of the study lead, which can be used to contact the lead. It is recommended to make this a hyperlink to lead's forums profile |
 | Study team | The team leading the study. |
-| Phenotype Development | Identify definitions |
-| Phenotype Evaluation | Indicating dataset used and steps to evaluate phenotype |
+| Phenotype Development | Identify phenotype definitions |
+| Phenotype Evaluation | Indicating dataset used and steps to evaluate phenotype validity. Identify the "noisy positive" (highly specific) and "noisy negative" (highly sensitive) cohorts used for phenotype evaluation. |
+| Cohort Definitions | A brief description of the exposure and outcome cohorts and delineation of the JSON definitions included in the _Phenotypes_ and _Cohorts_ folders |
+| Cohort Diagnostics | A hyperlink to the R Shiny app where the cohort diagnostics results can be viewed. |
+| Analysis Specifications | A brief description of the analysis design choices made by the study team. A detailed description of the study design should be included in the study protocol document. |
+| HADES Packages | List the HADES software packages required for network study execution. |
+| Study Sites | List the data partners involved in the network study and indicate the status of each site corresponding to: preparing for analysis, running analysis, results produced. |
+| Results explorer | A hyperlink to a web app (e.g. a Shiny app) where the results of the study can be explored. |
 | Study start date | When did work on the study commence? This date typically indicates when development of the protocol was initiated. Format: [Month] [Day], [Year] (e.g. May 1, 2019)|
 | Study end date | When was the study completed? This typically indicates when the analyses were completed and the results have been collected. Do not enter future (planned) dates here. Format: [Month] [Day], [Year] (e.g. May 1, 2019)| 
 | Protocol | A hyperlink to the protocol. The protocol is expected to be a document in the study repository itself. | 
 | Publications | Zero, one or more hyperlinks to papers produced as part of the study (comma-separated). | 
-| Results explorer | A hyperlink to a web app (e.g. a Shiny app) where the results of the study can be explored. |
+
 
 ### Study Status
 
@@ -49,6 +57,18 @@ Choose one of the following options:
 | <img src="https://img.shields.io/badge/Study%20Status-Suspended-red.svg" alt="Study Status: Suspended"> | The study has been suspended, and may or may not be continued at a later point in time. | 
 
 Copy the relevant markdown code from [this page](badgesMarkdownCode.md), and paste it in your README file, just below the study title.
+
+### Study Progress
+
+| IRB materials sufficient for review | No, Yes |
+| Cohort definition available | No, Yes |
+| Data partner recruitment status | Not Ready, Open, Closed |
+| Deadline for adding new data partners | MM/DD/YYYY |
+| Protocol building team recrutiment status | Not Ready, Open, Closed |
+| Deadline for adding new protocol building team members | MM/DD/YYYY |
+| Manuscript preparation team recruitment status | Not Ready, Open, Closed |
+| Deadline for adding new manuscript preparation team members | MM/DD/YYYY |
+
 
 ### Analytics Use Cases
 
