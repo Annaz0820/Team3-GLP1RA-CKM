@@ -22,7 +22,6 @@ The information in the repository README file will be used to automatically upda
 | Study status badge | A badge indicating the study status. See [below](#study-status) for valid options. |
 | Next Steps |  What needs to be done next and what is the time expected |
 | Research Question | A brief description of the research question being addressed. |
-
 | Analytics use case | One or more analytics use cases included in the study (in a comma-separated list). See [below](#analytics-use-cases) for valid options. |
 | Study type | The type of study. See [below](#study-types) for valid options. |
 | Tags | Zero, one, or more additional keywords that can be used to filter the list of studies. The list of tags is not restricted, but be conservative in making up new tags. For example: `EHDEN` to identify studies that are part of the [EHDEN project](https://www.ehden.eu/). |
