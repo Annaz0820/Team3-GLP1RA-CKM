@@ -7,6 +7,10 @@ An OHDSI study repository is expected to have a README.md file where the header 
 
 Here is a good example of a filled out network study [Type2DMLegend](https://github.com/ohdsi-studies/LegendT2dm).
 
+Another required element of an OHDSI study repository is the _Study Protocol_ document. A [template protocol document](https://github.com/OHDSI-JHU/NetworkStudy_Template/blob/master/Documents/Protocol.Rmd) is included in the Documents folder of this repo.
+
+Here is the [LegendT2dm protocol document](https://github.com/ohdsi-studies/LegendT2dm/blob/master/Documents/Protocol/Protocol.Rmd) as an example.
+
 **Tip:**
 In Github, md (markdown) files are automatically, but html are not.  Prepend the html url with this to view your changes.  [LegendT2M Protocol hmtl viewer](https://htmlpreview.github.io/?https://github.com/ohdsi-studies/LegendT2dm/blob/master/docs/Protocol.html)
 
