@@ -20,11 +20,15 @@ The information in the repository README file will be used to automatically upda
 | ------- | ----------- |
 | [Study title]      | A meaningful title of the research project.            
 | Study status badge | A badge indicating the study status. See [below](#study-status) for valid options. |
+| Next Steps |  What needs to be done next and what is the time expected |
 | Analytics use case | One or more analytics use cases included in the study (in a comma-separated list). See [below](#analytics-use-cases) for valid options. |
 | Study type | The type of study. See [below](#study-types) for valid options. |
 | Tags | Zero, one, or more additional keywords that can be used to filter the list of studies. The list of tags is not restricted, but be conservative in making up new tags. For example: `EHDEN` to identify studies that are part of the [EHDEN project](https://www.ehden.eu/). |
 | Study lead | The name of the study lead.|
 | Study lead forums tag | The OHDSI forums tag of the study lead, which can be used to contact the lead. It is recommended to make this a hyperlink to lead's forums profile |
+| Study team | The team leading the study. |
+| Phenotype Development | Identify definitions |
+| Phenotype Evaluation | Indicating dataset used and steps to evaluate phenotype |
 | Study start date | When did work on the study commence? This date typically indicates when development of the protocol was initiated. Format: [Month] [Day], [Year] (e.g. May 1, 2019)|
 | Study end date | When was the study completed? This typically indicates when the analyses were completed and the results have been collected. Do not enter future (planned) dates here. Format: [Month] [Day], [Year] (e.g. May 1, 2019)| 
 | Protocol | A hyperlink to the protocol. The protocol is expected to be a document in the study repository itself. | 
