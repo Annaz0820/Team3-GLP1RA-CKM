@@ -63,7 +63,7 @@ Copy the relevant markdown code from [this page](badgesMarkdownCode.md), and pas
 
 ### Study Progress
 
-| Element | Description |
+| Study Attribute | Value |
 | ------- | ----------- |
 | IRB materials sufficient for review | No, Yes |
 | Cohort definition available | No, Yes |
