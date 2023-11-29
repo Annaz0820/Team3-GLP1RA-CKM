@@ -63,6 +63,8 @@ Copy the relevant markdown code from [this page](badgesMarkdownCode.md), and pas
 
 ### Study Progress
 
+| Element | Description |
+| ------- | ----------- |
 | IRB materials sufficient for review | No, Yes |
 | Cohort definition available | No, Yes |
 | Data partner recruitment status | Not Ready, Open, Closed |
