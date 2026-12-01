@@ -1,94 +1,90 @@
-OHDSI Network Study README Template
-=================
 
-An OHDSI study repository is expected to have a README.md file where the header conforms to a standard. A template README file is provided here:
+# GLP-1 Receptor Agonists and Cardiovascular-Kidney-Metabolic Health
 
-**[README file template](templateREADME.md)**
+<img src="https://img.shields.io/badge/Study%20Status-Repo%20Created-lightgray.svg" alt="Study Status: Repo Created">
 
-Here is a good example of a filled out network study [Type2DMLegend](https://github.com/ohdsi-studies/LegendT2dm).
+- Analytics use case(s): **Characterization, Population-Level Estimation, Patient-Level Prediction**
+- Study type: **Clinical Application**
+- Tags: **GLP-1 RA, Type 2 Diabetes, CKM, MACE, AKI**
+- Study lead: **TBD**
+- Study team: **Shimei (Anna) Zhang, Xinlin Ye, Yufan Ren**
+- Study lead forums tag: **TBD**
+- Study start date: **TBD**
+- Study end date:
+- Protocol: **Under development**
+- Phenotype Development: **Preliminary ATLAS definitions developed**
+- Phenotype Evaluation: **Pending**
+- Study Analysis Package: **Under development**
+- Data Partners: **TBD**
+- Publications: **None**
+- Results explorer: **Not yet available**
 
-Another required element of an OHDSI study repository is the _Study Protocol_ document. A [template protocol document](https://github.com/OHDSI-JHU/NetworkStudy_Template/blob/master/Documents/Protocol.Rmd) is included in the Documents folder of this repo.
+## Study Description
 
-Here is the [LegendT2dm protocol document](https://github.com/ohdsi-studies/LegendT2dm/blob/master/Documents/Protocol/Protocol.Rmd) as an example.
+This study aims to investigate the utilization, comparative effectiveness, and safety of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) among patients with cardiovascular-kidney-metabolic (CKM) syndrome using observational health data standardized to the OMOP Common Data Model.
 
-**Tip:**
-In Github, md (markdown) files are automatically, but html are not.  Prepend the html url with this to view your changes.  [LegendT2M Protocol hmtl viewer](https://htmlpreview.github.io/?https://github.com/ohdsi-studies/LegendT2dm/blob/master/docs/Protocol.html)
+## Research Questions
 
-When initiating a repository, please copy this file, rename it to 'README.md', and fill in the fields as appropriate.
+### Q1. Treatment Utilization
 
-The information in the repository README file will be used to automatically update the [list of OHDSI research studies](https://data.ohdsi.org/OhdsiStudies/), so it is important to fill in the template accurately, and keep it up-to-date.
+Among adults with type 2 diabetes and CKM stages 2–4, which GLP-1 receptor agonists were patients exposed to, and in what sequence relative to other glucose-lowering therapies?
 
-## Elements in the README template
+### Q2. Comparative Effectiveness
 
-| Element | Description |
-| ------- | ----------- |
-| [Study title]      | A meaningful title of the research project.            
-| Study status badge | A badge indicating the study status. See [below](#study-status) for valid options. |
-| Next Steps |  What needs to be done next and what is the time expected |
-| Research Question | A brief description of the research question being addressed. |
-| Analytics use case | One or more analytics use cases included in the study (in a comma-separated list). See [below](#analytics-use-cases) for valid options. |
-| Study type | The type of study. See [below](#study-types) for valid options. |
-| Tags | Zero, one, or more additional keywords that can be used to filter the list of studies. The list of tags is not restricted, but be conservative in making up new tags. For example: `EHDEN` to identify studies that are part of the [EHDEN project](https://www.ehden.eu/). |
-| Study lead | The name of the study lead.|
-| Study lead forums tag | The OHDSI forums tag of the study lead, which can be used to contact the lead. It is recommended to make this a hyperlink to lead's forums profile |
-| Study team | The team leading the study. |
-| Phenotype Development | Identify phenotype definitions |
-| Phenotype Evaluation | Indicating dataset used and steps to evaluate phenotype validity. Identify the "noisy positive" (highly specific) and "noisy negative" (highly sensitive) cohorts used for phenotype evaluation. |
-| Cohort Definitions | A brief description of the exposure and outcome cohorts and delineation of the JSON definitions included in the _Phenotypes_ and _Cohorts_ folders |
-| Cohort Diagnostics | A hyperlink to the R Shiny app where the cohort diagnostics results can be viewed. |
-| Analysis Specifications | A brief description of the analysis design choices made by the study team. A detailed description of the study design should be included in the study protocol document. |
-| HADES Packages | List the HADES software packages required for network study execution. |
-| Study Sites | List the data partners involved in the network study and indicate the status of each site corresponding to: preparing for analysis, running analysis, results produced. |
-| Results explorer | A hyperlink to a web app (e.g. a Shiny app) where the results of the study can be explored. |
-| Study start date | When did work on the study commence? This date typically indicates when development of the protocol was initiated. Format: [Month] [Day], [Year] (e.g. May 1, 2019)|
-| Study end date | When was the study completed? This typically indicates when the analyses were completed and the results have been collected. Do not enter future (planned) dates here. Format: [Month] [Day], [Year] (e.g. May 1, 2019)| 
-| Protocol | A hyperlink to the protocol. The protocol is expected to be a document in the study repository itself. | 
-| Publications | Zero, one or more hyperlinks to papers produced as part of the study (comma-separated). | 
+Among adults with type 2 diabetes and CKM syndrome, does initiation of GLP-1 receptor agonists, compared with DPP-4 inhibitors, reduce the risk of major adverse cardiovascular events (MACE)?
 
+### Q3. Treatment Safety
 
-### Study Status
+For a given patient with CKM syndrome who newly initiates a GLP-1 receptor agonist, what is the probability of developing acute kidney injury within 90 days of treatment initiation?
 
-Choose one of the following options:
+## Preliminary Study Design
 
-| Badge             | Description                          |
-| ----------------- | ------------------------------------ |
-| <img src="https://img.shields.io/badge/Study%20Status-Repo%20Created-lightgray.svg" alt="Study Status: Repo Created"> | The study repository has just been created. Work has not yet commenced. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Started-blue.svg" alt="Study Status: Started"> | A first commit was made (to something else than the README file). Work has commenced. |
-| <img src="https://img.shields.io/badge/Study%20Status-Design%20Finalized-brightgreen.svg" alt="Study Status: Design Finalized"> | The protocol and study code have been finalized. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Results%20Available-yellow.svg" alt="Study Status: Results Available"> | The study results are publicly available, for example in a paper or results explorer app. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Complete-orange.svg" alt="Study Status: Complete"> | The study is complete, no further dissemination planned. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Suspended-red.svg" alt="Study Status: Suspended"> | The study has been suspended, and may or may not be continued at a later point in time. | 
+| Research Question | Study Design |
+|---|---|
+| Q1 | Descriptive characterization of drug utilization and treatment sequences |
+| Q2 | Active-comparator new-user cohort study |
+| Q3 | Patient-level prediction of 90-day AKI risk following GLP-1 RA initiation |
 
-Copy the relevant markdown code from [this page](badgesMarkdownCode.md), and paste it in your README file, just below the study title.
+Detailed eligibility criteria, baseline periods, follow-up windows, and analysis specifications will be refined during protocol development.
 
-### Study Progress
+## Preliminary Cohort Definitions
 
-| Study Attribute | Value |
-| ------- | ----------- |
-| IRB materials sufficient for review | No, Yes |
-| Cohort definition available | No, Yes |
-| Data partner recruitment status | Not Ready, Open, Closed |
-| Deadline for adding new data partners | MM/DD/YYYY |
-| Protocol building team recrutiment status | Not Ready, Open, Closed |
-| Deadline for adding new protocol building team members | MM/DD/YYYY |
-| Manuscript preparation team recruitment status | Not Ready, Open, Closed |
-| Deadline for adding new manuscript preparation team members | MM/DD/YYYY |
+Six preliminary cohort definitions have been established in ATLAS.
 
+| ATLAS ID | Cohort Definition |
+|---|---|
+| 1509 | Other glucose-lowering medication exposure with T2D and CKM |
+| 1511 | GLP-1 RA new users with T2D and CKM |
+| 1512 | GLP-1 RA exposure with T2D and CKM |
+| 1513 | DPP-4 inhibitor new users with T2D and CKM |
+| 1514 | Major adverse cardiovascular events (MACE) |
+| 1515 | Acute kidney injury (AKI) |
 
-### Analytics Use Cases
+## Preliminary Phenotype Definitions
 
-Choose one or more options from: 
+- Type 2 diabetes: Adults aged 18 years or older with documented T2D.
+- CKM syndrome: Defined using metabolic risk factors, kidney function, and cardiovascular disease status.
+- GLP-1 RA exposure: Exposure to GLP-1 receptor agonists.
+- GLP-1 RA new users: Initiation without prior GLP-1 RA use during a predefined baseline period.
+- Other glucose-lowering medications: Metformin, SGLT2 inhibitors, DPP-4 inhibitors, sulfonylureas, and insulin.
+- DPP-4 inhibitor new users: Initiation without prior DPP-4 inhibitor use during a predefined baseline period.
+- MACE: Nonfatal myocardial infarction, nonfatal stroke, or cardiovascular death, subject to data availability.
+- AKI: Acute kidney injury identified using diagnosis codes or available creatinine measurements.
 
-- `Characterization`
-- `Population-Level Estimation`, or
-- `Patient-Level Prediction` 
+## Current Challenges
 
-See [the Data Analytics Use Cases chapter](https://ohdsi.github.io/TheBookOfOhdsi/DataAnalyticsUseCases.html) for more details.
+- Missing kidney function measurements.
+- Limited capture of subclinical cardiovascular disease.
+- Limited availability of cardiovascular cause-of-death information.
+- Potential differences in baseline cardiovascular risk and follow-up between treatment groups.
+- Operational definition of CKM stages 2–4.
+- Alignment of the Q3 study population with the available exposure cohorts.
 
-### Study types
+## Next Steps
 
-Can be either:
-
-- `Methods Research` if the study explores a methodological question, for example an evaluation of various propensity score approaches. 
-- `Clinical Application` if the study aims to answer a clinically relevant question, for example 'Does drug A cause outcome B?'.
-
+- Obtain feedback from project points of contact.
+- Refine CKM staging and phenotype definitions.
+- Finalize cohort eligibility and temporal criteria.
+- Export ATLAS cohort definitions.
+- Develop cohort diagrams and the study protocol.
+- Conduct phenotype evaluation and cohort diagnostics.
