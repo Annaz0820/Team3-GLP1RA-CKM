@@ -224,7 +224,7 @@ Where serial creatinine measurements are available, compare diagnosis-based AKI 
 
 Assess sample size using the event rate, number of candidate predictor parameters and anticipated model performance [10]. Quantify unknown outcomes, compare patients with and without complete follow-up and review death capture. Defer model fitting if event counts or outcome coverage are inadequate.
 
-Report the area under the receiver operating characteristic curve, a calibration plot, calibration intercept and slope, and the Brier score with uncertainty intervals. Compare observed and predicted risks by T2D status and CKM stage where counts permit. This is internal validation.
+Report the area under the receiver operating characteristic curve, a calibration plot, calibration intercept and slope, and the Brier score with uncertainty intervals. Compare observed and predicted risks by T2D status and CKM stage where counts permit.
 
 ## Strengths and limitations
 
