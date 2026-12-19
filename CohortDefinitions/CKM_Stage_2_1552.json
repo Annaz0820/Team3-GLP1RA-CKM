@@ -340,13 +340,13 @@
                 },
                 "Unit": [
                   {
-                    "CONCEPT_CODE": "258808001",
-                    "CONCEPT_ID": 4120725,
-                    "CONCEPT_NAME": "pg/mL",
+                    "CONCEPT_CODE": "pg/mL",
+                    "CONCEPT_ID": 8845,
+                    "CONCEPT_NAME": "picogram per milliliter",
                     "DOMAIN_ID": "Unit",
                     "INVALID_REASON_CAPTION": "Unknown",
                     "STANDARD_CONCEPT_CAPTION": "Unknown",
-                    "VOCABULARY_ID": "SNOMED"
+                    "VOCABULARY_ID": "UCUM"
                   }
                 ]
               }
@@ -377,13 +377,13 @@
                 },
                 "Unit": [
                   {
-                    "CONCEPT_CODE": "258808001",
-                    "CONCEPT_ID": 4120725,
-                    "CONCEPT_NAME": "pg/mL",
+                    "CONCEPT_CODE": "pg/mL",
+                    "CONCEPT_ID": 8845,
+                    "CONCEPT_NAME": "picogram per milliliter",
                     "DOMAIN_ID": "Unit",
                     "INVALID_REASON_CAPTION": "Unknown",
                     "STANDARD_CONCEPT_CAPTION": "Unknown",
-                    "VOCABULARY_ID": "SNOMED"
+                    "VOCABULARY_ID": "UCUM"
                   }
                 ]
               }
@@ -414,13 +414,13 @@
                 },
                 "Unit": [
                   {
-                    "CONCEPT_CODE": "258804004",
-                    "CONCEPT_ID": 4120723,
-                    "CONCEPT_NAME": "ng/L",
+                    "CONCEPT_CODE": "ng/L",
+                    "CONCEPT_ID": 8725,
+                    "CONCEPT_NAME": "nanogram per liter",
                     "DOMAIN_ID": "Unit",
                     "INVALID_REASON_CAPTION": "Unknown",
                     "STANDARD_CONCEPT_CAPTION": "Unknown",
-                    "VOCABULARY_ID": "SNOMED"
+                    "VOCABULARY_ID": "UCUM"
                   }
                 ],
                 "Gender": [
@@ -462,13 +462,13 @@
                 },
                 "Unit": [
                   {
-                    "CONCEPT_CODE": "258804004",
-                    "CONCEPT_ID": 4120723,
-                    "CONCEPT_NAME": "ng/L",
+                    "CONCEPT_CODE": "ng/L",
+                    "CONCEPT_ID": 8725,
+                    "CONCEPT_NAME": "nanogram per liter",
                     "DOMAIN_ID": "Unit",
                     "INVALID_REASON_CAPTION": "Unknown",
                     "STANDARD_CONCEPT_CAPTION": "Unknown",
-                    "VOCABULARY_ID": "SNOMED"
+                    "VOCABULARY_ID": "UCUM"
                   }
                 ],
                 "Gender": [
@@ -510,13 +510,13 @@
                 },
                 "Unit": [
                   {
-                    "CONCEPT_CODE": "258804004",
-                    "CONCEPT_ID": 4120723,
-                    "CONCEPT_NAME": "ng/L",
+                    "CONCEPT_CODE": "ng/L",
+                    "CONCEPT_ID": 8725,
+                    "CONCEPT_NAME": "nanogram per liter",
                     "DOMAIN_ID": "Unit",
                     "INVALID_REASON_CAPTION": "Unknown",
                     "STANDARD_CONCEPT_CAPTION": "Unknown",
-                    "VOCABULARY_ID": "SNOMED"
+                    "VOCABULARY_ID": "UCUM"
                   }
                 ],
                 "Gender": [
@@ -558,13 +558,13 @@
                 },
                 "Unit": [
                   {
-                    "CONCEPT_CODE": "258804004",
-                    "CONCEPT_ID": 4120723,
-                    "CONCEPT_NAME": "ng/L",
+                    "CONCEPT_CODE": "ng/L",
+                    "CONCEPT_ID": 8725,
+                    "CONCEPT_NAME": "nanogram per liter",
                     "DOMAIN_ID": "Unit",
                     "INVALID_REASON_CAPTION": "Unknown",
                     "STANDARD_CONCEPT_CAPTION": "Unknown",
-                    "VOCABULARY_ID": "SNOMED"
+                    "VOCABULARY_ID": "UCUM"
                   }
                 ],
                 "Gender": [
