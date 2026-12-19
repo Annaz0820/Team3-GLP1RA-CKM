@@ -16,6 +16,7 @@
 An em dash marks an unverified ATLAS concept set ID. The team inventory lists 1027 for CKD-EPI 2021. All three eGFR rows link to a single export. Confirmation of the ATLAS ID for that combined set is pending.
 
 ## CKM stage 4 clinical CVD
+|CKM_Stage_4_Clinical_CVD_ConceptSet.json|1018|
 [JSON](CKM_Stage_4_Clinical_CVD_ConceptSet.json)
 Are reused in cohort staging
 
