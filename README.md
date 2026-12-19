@@ -64,8 +64,6 @@ Detailed eligibility criteria, baseline periods, follow-up windows, and analysis
 
 ## Preliminary Cohort Definitions
 
-Six preliminary cohort definitions have been established in ATLAS.
-
 | ATLAS ID | Cohort Definition |
 |---|---|
 | 1509 | Other glucose-lowering medication exposure with T2D and CKM |
@@ -74,6 +72,7 @@ Six preliminary cohort definitions have been established in ATLAS.
 | 1513 | DPP-4 inhibitor new users with T2D and CKM |
 | 1514 | Major adverse cardiovascular events (MACE) |
 | 1515 | Acute kidney injury (AKI) |
+| [1552](CohortDefinitions/1552.json) | Preliminary CKM Stage 2 screen in adults with documented T2D |
 
 ## Preliminary Phenotype Definitions
 
