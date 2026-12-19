@@ -9,6 +9,7 @@
 | Q2 — Comparative effectiveness | MACE outcome | 1514 | [JSON](1514.json) |
 | Q3 — Treatment safety | GLP-1 RA new users, draft target cohort | 1550 | Q3 draft file in this folder |
 | Q3 — Treatment safety | AKI outcome | 1515 | [JSON](1515.json) |
+|-|CKM Stage 2|1552|[JSON](1552.json)|
 
 The Q3 analysis evaluates AKI within 90 days after GLP-1 RA initiation.
 CKM eligibility at initiation is pending team confirmation.
