@@ -127,6 +127,17 @@ Share the protocol, reviewed definitions and permitted aggregate findings throug
 
 ## Preliminary ATLAS definitions
 
+| Question | ATLAS cohorts and remaining work |
+| --- | --- |
+| Q1 — Treatment utilization | #1509 other glucose-lowering therapies and #1512 GLP-1 RA exposure. |
+| Q2 — Comparative effectiveness | #1511 GLP-1 RA new users, #1513 DPP-4i new users, and #1514 MACE. |
+| Q3 — Treatment safety | #1550 GLP-1 RA new users (draft target cohort) and #1515 AKI outcome. Confirm that #1550 implements the protocol's 365-day GLP-1 RA washout, CKM stages 1–4 eligibility, and exclusion of active AKI at initiation. Confirm that T2D is not required. |
+
+See [Cohort Definitions](../CohortDefinitions/) for cohort exports and
+[Phenotype Definitions](../PhenotypeDefinitions/) for the CKM Stage 3 measurement concept sets.
+
+## Preliminary ATLAS definitions
+
 | Question | Existing ATLAS IDs and remaining work |
 |---|---|
 | Q1 | 1509 other therapies and 1512 GLP-1 RA exposure. Separate drug classes for sequencing. |
