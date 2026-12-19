@@ -23,6 +23,21 @@
 
 This study aims to investigate the utilization, comparative effectiveness, and safety of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) among patients with cardiovascular-kidney-metabolic (CKM) syndrome using observational health data standardized to the OMOP Common Data Model.
 
+## Study Materials
+
+- [Study protocol and supporting documents](Documents/)
+- [Phenotype definitions and OMOP concept IDs](PhenotypeDefinitions/)
+- [ATLAS cohort definitions for Q1–Q3](CohortDefinitions/)
+
+## Research Questions
+
+| Question | Focus |
+|---|---|
+| Q1 — Treatment utilization | Describe GLP-1 RA use and sequencing with other glucose-lowering therapies. |
+| Q2 — Comparative effectiveness | Compare MACE risk among new users of GLP-1 RAs and DPP-4 inhibitors. |
+| Q3 — Treatment safety | Estimate the 90-day risk of AKI after GLP-1 RA initiation. |
+
+The Q3 target cohort is a draft pending confirmation of CKM eligibility at treatment initiation.
 ## Research Questions
 
 ### Q1. Treatment Utilization
