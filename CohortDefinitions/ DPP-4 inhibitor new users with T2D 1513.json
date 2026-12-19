@@ -503,7 +503,7 @@
     "DemographicCriteriaList": [],
     "Groups": [
       {
-        "Type": "ALL",
+        "Type": "ANY",
         "CriteriaList": [
           {
             "Criteria": {
@@ -545,8 +545,8 @@
               "UseEventEnd": false
             },
             "Occurrence": {
-              "Type": 2,
-              "Count": 1
+              "Type": 0,
+              "Count": 0
             }
           }
         ],
