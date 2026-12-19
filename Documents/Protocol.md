@@ -161,7 +161,7 @@ Follow-up ends at the earliest of the study horizon, end of observation, data cu
 
 ### Assigning one CKM stage at treatment
 
-The four ATLAS cohorts use different entry dates. We will reassess the evidence in R for each treatment date, using only information through day −1. The following hierarchy is proposed for analysis. Use days −365 to −1 for laboratory screening, Stage 4 risk factors and kidney diagnoses or dialysis dependence. Use days −90 to −1 for recent kidney results or procedures and all available prior history for clinical CVD. Repeated kidney findings retain their interval relative to the recent record.
+The four ATLAS cohorts use different entry dates. We will reassess the evidence in R for each treatment date, using only information through day −1. The following hierarchy is proposed for analysis. Use days −365 to −1 for laboratory screening, Stage 4 risk factors and kidney diagnoses or dialysis dependence. Use days −90 to −1 for recent kidney results or procedures and all available prior history for clinical CVD. For repeated eGFR measurements or dialysis procedures, the more recent record must occur within 90 days before treatment initiation. An earlier qualifying record of the same type must occur 90–365 days before the more recent record.
 
 With clinical CVD, assess 4b first and then 4a. If neither rule is supported, record “clinical CVD, subtype uncertain.” Without clinical CVD, assign patients with prior T2D to Stage 3 if the screen is positive and otherwise to Stage 2, flagging missing tests. Keep other patients unclassified. Retain uncertain and unclassified patients in overall analyses when eligible. Stages 0 and 1 remain outside the current implementation.
 
