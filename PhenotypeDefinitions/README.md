@@ -8,8 +8,10 @@
 | High-sensitivity troponin I | — | 36306105 | 89579-7 |
 | eGFR (CKD-EPI 2021) | 1027 | 1619025 | 98979-8 |
 | UACR | — | 3034485 | 9318-7 |
-|CKM stage 4 clinical CVD|1018 |-|-|
 
 An em dash indicates that the ATLAS concept set ID has not yet been verified.
+## CKM Stage 2 in adults with T2D
+
+The shared Stage 2 definition will also consider adults without T2D who have hypertension, hypertriglyceridemia, metabolic syndrome or moderate-to-high-risk CKD. The team will select a common staging date, assign the highest supported stage and flag incomplete assessments. See [CKM staging](../Documents/Protocol.md#ckm-staging).
 
 See [Cohort Definitions](../CohortDefinitions/) for the Q1–Q3 cohort files.
