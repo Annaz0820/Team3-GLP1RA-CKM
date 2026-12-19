@@ -4,7 +4,7 @@
 
 **Team 3 · Working protocol draft 0.1 · December 16, 2026**
 
-[Study protocol](Documents/Protocol.md) · [Treatment and outcome cohorts](CohortDefinitions/README.md) · [CKM phenotypes and concept sets](PhenotypeDefinitions/README.md)
+[Study protocol](Documents/Protocol.md) · [ATLAS cohorts](CohortDefinitions/README.md) · [CKM concept sets](PhenotypeDefinitions/README.md)
 
 We are studying how adults with cardiovascular-kidney-metabolic (CKM) syndrome use glucagon-like peptide-1 receptor agonists (GLP-1 RAs). We will describe treatment sequences, compare cardiovascular outcomes in people starting two different drug classes, and predict an individual's risk of acute kidney injury (AKI) after starting a GLP-1 RA. The first two analyses focus on adults with type 2 diabetes (T2D). The prediction study also includes eligible adults without T2D.
 
@@ -17,7 +17,7 @@ We are studying how adults with cardiovascular-kidney-metabolic (CKM) syndrome u
 - **Study lead and OHDSI forum handle** — Pending team confirmation
 - **Study start and end dates** — Pending confirmation
 - **Protocol** — [Working draft 0.1](Documents/Protocol.md)
-- **Phenotype development** — In progress. [CKM staging and measurement inventory](PhenotypeDefinitions/README.md)
+- **Phenotype development** — In progress. [Stage definitions](CohortDefinitions/README.md#ckm-staging) and [concept sets](PhenotypeDefinitions/README.md)
 - **Phenotype evaluation** — Preliminary ATLAS generation completed for stages 4a and 4b. Formal validation and selection of reference cohorts pending.
 - **Cohort diagnostics** — Pending. [Planned checks](Documents/Protocol.md#study-diagnostics)
 - **Study analysis package and HADES package selection** — Pending
@@ -58,7 +58,7 @@ Each ID links to an export. A **concept-set draft** contains codes but no entry 
 |---|---|---|
 | Q1 | [1512 · GLP-1 RA exposure](CohortDefinitions/1512.json) and [1509 · other glucose-lowering therapies](CohortDefinitions/1509.json) | Concept-set drafts |
 | Q2 | [1511 · GLP-1 RA initiators](CohortDefinitions/1511.json) and [1513 · DPP-4i initiators](CohortDefinitions/1513.json) | Concept-set drafts |
-| Q2 | [1514 · Cardiovascular events](CohortDefinitions/1514.json) | Acute MI/stroke draft in ATLAS. Confirm encounter filters in the repository export before analysis. |
+| Q2 | [1514 · Cardiovascular events](CohortDefinitions/1514.json) | Draft MI/stroke outcome with inpatient and emergency visit filters. Cardiovascular death is not captured. Review historical diagnoses and sequelae before analysis. |
 | Q3 | [1550 · GLP-1 RA initiators](CohortDefinitions/Q3_GLP1RA_New_Users_1550_draft.json) and [expanded CKM eligibility draft](CohortDefinitions/Q3_GLP1RA_New_Users_CKM_eligibility_draft.json) | Two drafts with different eligibility rules. Final selection pending. |
 | Q3 | [1515 · Acute kidney injury](CohortDefinitions/1515.json) | Concept-set draft |
 
@@ -69,10 +69,10 @@ The [staging protocol](Documents/Protocol.md#ckm-staging) proposes assigning the
 | Stage | Current definition | Remaining work |
 |---|---|---|
 | 0–1 | Proposed criteria in the protocol | Standalone definitions pending. |
-| 2 | [1552](PhenotypeDefinitions/CKM_Stage_2_1552.json) is a preliminary CKM stage 2 screen in adults with documented T2D. It applies exclusions for higher-stage disease. | Review coverage of people who meet stage 2 criteria without T2D. |
+| 2 | [1552](CohortDefinitions/CKM_Stage_2_1552.json) is a preliminary CKM stage 2 screen in adults with documented T2D. It applies exclusions for higher-stage disease. | Review coverage of people who meet stage 2 criteria without T2D. |
 | 3 | [Six measurement concept sets](PhenotypeDefinitions/README.md) cover BNP, NT-proBNP, high-sensitivity troponins I and T, eGFR, and UACR. | Standalone stage 3 cohort pending. |
-| 4a | [1554](PhenotypeDefinitions/CKM_Stage_4a_1554.json) requires clinical cardiovascular disease (CVD), CKM risk factors, and documented kidney function without qualifying kidney failure. | Initial generation completed. Formal evaluation pending. |
-| 4b | [1553](PhenotypeDefinitions/CKM_Stage_4b_1553.json) requires clinical CVD and evidence of chronic kidney failure. | Initial generation completed. Formal evaluation pending. |
+| 4a | [1554](CohortDefinitions/CKM_Stage_4a_1554.json) requires clinical cardiovascular disease (CVD), CKM risk factors, and documented kidney function without qualifying kidney failure. | Initial generation completed. Formal evaluation pending. |
+| 4b | [1553](CohortDefinitions/CKM_Stage_4b_1553.json) requires clinical CVD and evidence of chronic kidney failure. | Initial generation completed. Formal evaluation pending. |
 
 ## Next steps before analysis
 
