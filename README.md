@@ -1,104 +1,84 @@
-
 # GLP-1 Receptor Agonists and Cardiovascular-Kidney-Metabolic Health
 
-<img src="https://img.shields.io/badge/Study%20Status-Repo%20Created-lightgray.svg" alt="Study Status: Repo Created">
+<img src="https://img.shields.io/badge/Study%20Status-Started-blue.svg" alt="Study Status: Started">
 
-- Analytics use case(s): **Characterization, Population-Level Estimation, Patient-Level Prediction**
-- Study type: **Clinical Application**
-- Tags: **GLP-1 RA, Type 2 Diabetes, CKM, MACE, AKI**
-- Study lead: **TBD**
-- Study team: **Shimei (Anna) Zhang, Xinlin Ye, Yufan Ren**
-- Study lead forums tag: **TBD**
-- Study start date: **TBD**
-- Study end date:
-- Protocol: **Under development**
-- Phenotype Development: **Preliminary ATLAS definitions developed**
-- Phenotype Evaluation: **Pending**
-- Study Analysis Package: **Under development**
-- Data Partners: **TBD**
-- Publications: **None**
-- Results explorer: **Not yet available**
+**Team 3 · Working protocol draft 0.1 · December 16, 2026**
 
-## Study Description
+[Study protocol](Documents/Protocol.md) · [Treatment and outcome cohorts](CohortDefinitions/README.md) · [CKM phenotypes and concept sets](PhenotypeDefinitions/README.md)
 
-This study aims to investigate the utilization, comparative effectiveness, and safety of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) among patients with cardiovascular-kidney-metabolic (CKM) syndrome using observational health data standardized to the OMOP Common Data Model.
+We are studying how adults with cardiovascular-kidney-metabolic (CKM) syndrome use glucagon-like peptide-1 receptor agonists (GLP-1 RAs). We will describe treatment sequences, compare cardiovascular outcomes in people starting two different drug classes, and predict an individual's risk of acute kidney injury (AKI) after starting a GLP-1 RA. The first two analyses focus on adults with type 2 diabetes (T2D). The prediction study also includes eligible adults without T2D.
 
-## Study Materials
+## Study information
 
-- [Study protocol and supporting documents](Documents/)
-- [Phenotype definitions and OMOP concept IDs](PhenotypeDefinitions/)
-- [ATLAS cohort definitions for Q1–Q3](CohortDefinitions/)
+- **Analytics use cases** — Characterization, Population-Level Estimation, Patient-Level Prediction
+- **Study type** — Clinical Application. Observational study using electronic health records mapped to the OMOP Common Data Model.
+- **Tags** — GLP-1 RA, CKM, T2D, DPP-4i, MACE, AKI
+- **Study team** — Shimei (Anna) Zhang, Xinlin Ye, and Yufan Ren
+- **Study lead and OHDSI forum handle** — Pending team confirmation
+- **Study start and end dates** — Pending confirmation
+- **Protocol** — [Working draft 0.1](Documents/Protocol.md)
+- **Phenotype development** — In progress. [CKM staging and measurement inventory](PhenotypeDefinitions/README.md)
+- **Phenotype evaluation** — Preliminary ATLAS generation completed for stages 4a and 4b. Formal validation and selection of reference cohorts pending.
+- **Cohort diagnostics** — Pending. [Planned checks](Documents/Protocol.md#study-diagnostics)
+- **Study analysis package and HADES package selection** — Pending
+- **Data partners** — Pending confirmation. Preliminary feasibility work used the JHM OMOP data source in ATLAS.
+- **Publications** — None to date
+- **Results explorer** — Pending
 
-## Research Questions
+## Research questions and study design
 
-| Question | Focus |
-|---|---|
-| Q1 — Treatment utilization | Describe GLP-1 RA use and sequencing with other glucose-lowering therapies. |
-| Q2 — Comparative effectiveness | Compare MACE risk among new users of GLP-1 RAs and DPP-4 inhibitors. |
-| Q3 — Treatment safety | Estimate the 90-day risk of AKI after GLP-1 RA initiation. |
+```mermaid
+flowchart TD
+    A["Adults with CKM syndrome in OMOP data"] --> B["Q1 · Characterization"]
+    A --> C["Q2 · Population-level estimation"]
+    A --> D["Q3 · Patient-level prediction"]
+    B --> E["Treatment sequences around GLP-1 RA use"]
+    C --> F["One-year cardiovascular risk by treatment"]
+    D --> G["Individual 90-day AKI risk"]
+```
 
-The Q3 target cohort is a draft pending confirmation of CKM eligibility at treatment initiation.
-## Research Questions
+The [working design](Documents/Protocol.md#study-design-exposures-and-time-windows) proposes one index date per person for each question. Day 0 is the treatment index date. Baseline spans days −365 through −1.
 
-### Q1. Treatment Utilization
+| Research question | Population and index date | Planned analysis |
+|---|---|---|
+| **Q1 · Utilization** — Which GLP-1 RAs do patients use, and which therapies precede or follow them? | Adults with T2D and CKM stages 2–4 at their first eligible GLP-1 RA record. | Describe ingredients and sequences by CKM stage from day −365 through day 365. Count same-day starts as concurrent. |
+| **Q2 · Comparative effectiveness** — How does the one-year risk of major adverse cardiovascular events (MACE) compare between drug classes? | Adults with T2D and CKM starting a GLP-1 RA or a dipeptidyl peptidase-4 inhibitor (DPP-4i) after 365 days free of both classes. | Match new users on propensity scores. Compare time to first event on days 1–365 and report hazard ratios with 95% confidence intervals. |
+| **Q3 · Safety prediction** — What is an individual's 90-day risk of AKI after starting a GLP-1 RA? | Adults with CKM stages 1–4 starting a GLP-1 RA, excluding active AKI at initiation. Washout duration pending confirmation. | Fit a penalized logistic model using pre-index predictors. Evaluate discrimination and calibration in a held-out sample for AKI on days 1–90. |
 
-Among adults with type 2 diabetes and CKM stages 2–4, which GLP-1 receptor agonists were patients exposed to, and in what sequence relative to other glucose-lowering therapies?
+### Outcome definitions
 
-### Q2. Comparative Effectiveness
+- **Q2.** The intended MACE composite includes nonfatal myocardial infarction (MI), nonfatal stroke, and cardiovascular death. If cause of death is unreliable, the endpoint will be labeled **acute MI or stroke**. The protocol requires an inpatient or emergency encounter for acute MI or stroke and excludes historical diagnoses and sequelae.
+- **Q3.** We will identify the first recorded AKI diagnosis during follow-up and compare it with creatinine-based ascertainment if serial measurements permit. Patients lost to follow-up before day 90 with unknown outcomes will remain unclassified.
 
-Among adults with type 2 diabetes and CKM syndrome, does initiation of GLP-1 receptor agonists, compared with DPP-4 inhibitors, reduce the risk of major adverse cardiovascular events (MACE)?
+## ATLAS cohort inventory
 
-### Q3. Treatment Safety
+Each ID links to an export. A **concept-set draft** contains codes but no entry event in the saved file. Live ATLAS edits may be newer. The [cohort inventory](CohortDefinitions/README.md) lists the inclusion rules and remaining checks.
 
-For a given patient with CKM syndrome who newly initiates a GLP-1 receptor agonist, what is the probability of developing acute kidney injury within 90 days of treatment initiation?
+| Use | Definition and ATLAS ID | Status in this repository |
+|---|---|---|
+| Q1 | [1512 · GLP-1 RA exposure](CohortDefinitions/1512.json) and [1509 · other glucose-lowering therapies](CohortDefinitions/1509.json) | Concept-set drafts |
+| Q2 | [1511 · GLP-1 RA initiators](CohortDefinitions/1511.json) and [1513 · DPP-4i initiators](CohortDefinitions/1513.json) | Concept-set drafts |
+| Q2 | [1514 · Cardiovascular events](CohortDefinitions/1514.json) | Acute MI/stroke draft in ATLAS. Confirm encounter filters in the repository export before analysis. |
+| Q3 | [1550 · GLP-1 RA initiators](CohortDefinitions/Q3_GLP1RA_New_Users_1550_draft.json) and [expanded CKM eligibility draft](CohortDefinitions/Q3_GLP1RA_New_Users_CKM_eligibility_draft.json) | Two drafts with different eligibility rules. Final selection pending. |
+| Q3 | [1515 · Acute kidney injury](CohortDefinitions/1515.json) | Concept-set draft |
 
-## Preliminary Study Design
+## CKM phenotype development
 
-| Research Question | Study Design |
-|---|---|
-| Q1 | Descriptive characterization of drug utilization and treatment sequences |
-| Q2 | Active-comparator new-user cohort study |
-| Q3 | Patient-level prediction of 90-day AKI risk following GLP-1 RA initiation |
+The [staging protocol](Documents/Protocol.md#ckm-staging) proposes assigning the highest stage supported by pre-index evidence. We will flag incomplete assessments and avoid treating missing tests as normal findings.
 
-Detailed eligibility criteria, baseline periods, follow-up windows, and analysis specifications will be refined during protocol development.
+| Stage | Current definition | Remaining work |
+|---|---|---|
+| 0–1 | Proposed criteria in the protocol | Standalone definitions pending. |
+| 2 | [1552](PhenotypeDefinitions/CKM_Stage_2_1552.json) is a preliminary CKM stage 2 screen in adults with documented T2D. It applies exclusions for higher-stage disease. | Review coverage of people who meet stage 2 criteria without T2D. |
+| 3 | [Six measurement concept sets](PhenotypeDefinitions/README.md) cover BNP, NT-proBNP, high-sensitivity troponins I and T, eGFR, and UACR. | Standalone stage 3 cohort pending. |
+| 4a | [1554](PhenotypeDefinitions/CKM_Stage_4a_1554.json) requires clinical cardiovascular disease (CVD), CKM risk factors, and documented kidney function without qualifying kidney failure. | Initial generation completed. Formal evaluation pending. |
+| 4b | [1553](PhenotypeDefinitions/CKM_Stage_4b_1553.json) requires clinical CVD and evidence of chronic kidney failure. | Initial generation completed. Formal evaluation pending. |
 
-## Preliminary Cohort Definitions
+## Next steps before analysis
 
-| ATLAS ID | Cohort Definition |
-|---|---|
-| 1509 | Other glucose-lowering medication exposure with T2D and CKM |
-| 1511 | GLP-1 RA new users with T2D and CKM |
-| 1512 | GLP-1 RA exposure with T2D and CKM |
-| 1513 | DPP-4 inhibitor new users with T2D and CKM |
-| 1514 | Major adverse cardiovascular events (MACE) |
-| 1515 | Acute kidney injury (AKI) |
-| [1552](CohortDefinitions/1552.json) | Preliminary CKM Stage 2 screen in adults with documented T2D |
+1. **Align the Q3 timeline.** The [protocol methods](Documents/Protocol.md#study-design-exposures-and-time-windows) and both Q3 exports use a 90-day drug washout. The [appendix](Documents/Protocol.md#appendix) and [R Markdown draft](Documents/Protocol.Rmd) specify 365 days. Confirm washout separately from baseline observation and the 90-day outcome window.
+2. **Review eligibility.** Reconcile the Q3 drafts and verify pre-index CKM criteria and active-AKI exclusion. For Q2, check washout for both classes and exclusions for same-day dual initiation and index-day MI or stroke.
+3. **Evaluate the phenotypes.** Compare the standalone and embedded CVD concept sets. Review stage overlap at a common index date, laboratory units, missing measurements, imaging coverage, and cause-of-death availability.
+4. **Assess feasibility.** Check attrition, event counts, and follow-up completeness before fitting models. See the [analysis plan](Documents/Protocol.md#data-analysis-plan) and [study diagnostics](Documents/Protocol.md#study-diagnostics) for balance, precision, and sensitivity checks.
 
-## Preliminary Phenotype Definitions
-
-- Type 2 diabetes: Adults aged 18 years or older with documented T2D.
-- CKM syndrome: Defined using metabolic risk factors, kidney function, and cardiovascular disease status.
-- GLP-1 RA exposure: Exposure to GLP-1 receptor agonists.
-- GLP-1 RA new users: Initiation without prior GLP-1 RA use during a predefined baseline period.
-- Other glucose-lowering medications: Metformin, SGLT2 inhibitors, DPP-4 inhibitors, sulfonylureas, and insulin.
-- DPP-4 inhibitor new users: Initiation without prior DPP-4 inhibitor use during a predefined baseline period.
-- MACE: Nonfatal myocardial infarction, nonfatal stroke, or cardiovascular death, subject to data availability.
-- AKI: Acute kidney injury identified using diagnosis codes or available creatinine measurements.
-
-## Current Challenges
-
-- Missing kidney function measurements.
-- Limited capture of subclinical cardiovascular disease.
-- Limited availability of cardiovascular cause-of-death information.
-- Potential differences in baseline cardiovascular risk and follow-up between treatment groups.
-- Operational definition of CKM stages 2–4.
-- Alignment of the Q3 study population with the available exposure cohorts.
-
-## Next Steps
-
-- Obtain feedback from project points of contact.
-- Refine CKM staging and phenotype definitions.
-- Finalize cohort eligibility and temporal criteria.
-- Export ATLAS cohort definitions.
-- Develop cohort diagrams and the study protocol.
-- Conduct phenotype evaluation and cohort diagnostics.
+The protocol requires patient-level information to remain in the approved study environment. The team will review data-use requirements before releasing aggregate findings.
