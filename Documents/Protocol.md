@@ -36,8 +36,8 @@ Version 0.1, December 16, 2026. This working draft incorporates the team's CKM s
 | Milestone | Status |
 |---|---|
 | Research questions and initial concept sets | Drafted |
-| ATLAS entry rules and CKM phenotypes | In development |
-| Cohort checks and analyses | Planned |
+| ATLAS entry rules and CKM phenotypes | Drafted |
+| Cohort checks and analyses | Drafted |
 
 # Rationale and background
 
@@ -69,7 +69,17 @@ We will develop adult phenotypes independently of diabetes status. We will assig
 | 3 | Subclinical CVD with CKM risk factors, or a risk equivalent such as very-high-risk CKD or 10-year PREVENT-CVD risk of at least 20% when calculable. |
 | 4 | Coronary heart disease, heart failure, stroke, peripheral arterial disease or atrial fibrillation, plus excess or dysfunctional adiposity, another metabolic risk factor or CKD. |
 
-**Stage 4 subtypes.** Stage 4b requires kidney failure, indicated by eGFR below 15 mL/min/1.73 m² with supporting chronicity evidence or chronic kidney replacement therapy. We will review prior measurements and kidney failure diagnoses to distinguish acute changes [3]. Stage 4a requires adequate evidence against kidney failure. Insufficient or conflicting evidence leaves the subtype undetermined.
+**Preliminary Stage 2 (ATLAS 1552).** ATLAS selects the earliest T2D diagnosis recorded at age 18 or older after at least 365 days of continuous observation. The screen excludes recorded clinical CVD through that date. During days −365 through 0, any of the following findings also excludes a person from the screen.
+
+- B-type natriuretic peptide (BNP) ≥35 pg/mL or NT-proBNP ≥125 pg/mL.
+- High-sensitivity troponin T ≥14 ng/L in women or ≥22 ng/L in men, or high-sensitivity troponin I ≥10 ng/L in women or ≥12 ng/L in men.
+- eGFR <30 mL/min/1.73 m².
+- eGFR <60 mL/min/1.73 m² and a same-day urine albumin-to-creatinine ratio (UACR) ≥300 mg/g.
+- eGFR <45 mL/min/1.73 m² and a same-day UACR ≥30 mg/g.
+
+For the shared adult phenotype, we will evaluate T2D, hypertension, hypertriglyceridemia, metabolic syndrome or moderate-to-high-risk CKD at a common staging date [1,3]. For Q1, we will reassess stage using the year before the first eligible GLP-1 RA record, ending on day −1. An earlier stage assignment may have changed by the time of treatment.
+
+**Preliminary Stage 4.** Stage 4b requires kidney failure, indicated by eGFR below 15 mL/min/1.73 m² with supporting chronicity evidence or chronic kidney replacement therapy. We will review prior measurements and kidney failure diagnoses to distinguish acute changes [3]. Stage 4a requires adequate evidence against kidney failure. Insufficient or conflicting evidence leaves the subtype undetermined.
 
 For a separate imaging assessment, we will count adults with echocardiography, CAC scores and both. We will anchor measurements to the first of either test, from one year before through one month after. Drug analyses require no imaging and use only pre-index information for staging.
 
@@ -107,9 +117,13 @@ Baseline variables include age, sex, calendar year, CKM stage, prior CVD and AKI
 
 Check cohort attrition, event counts, follow-up, laboratory coverage and plausible units. Use observed counts to assess precision, power and prediction feasibility. Compare propensity score overlap and target absolute standardized differences below 0.10 after matching. Withhold poorly supported subgroup estimates. Examine negative controls for residual bias.
 
+**Stage 2 checks.** We will report unique people at entry and after each exclusion. For each measurement we will check the recorded units, the proportion with a usable result and the proportion with no result. We will quantify how often eGFR and UACR occur on the same day. We will compare assignments across stages on the same date and review any overlap. We will report incomplete assessments separately.
+
 # Strengths and limitations
 
 A common data model supports reproducible definitions. Comparing new users aligns follow-up. Treatment selection, incomplete imaging, unrecorded outside care and uncertain medication adherence may still bias results.
+
+**Stage 2 limitations.** The preliminary screen requires a recorded T2D diagnosis. People with missing tests can pass the exclusions, while people with isolated acute abnormalities can be excluded. The screen omits coronary calcium, echocardiographic findings and PREVENT-CVD risk. Its count cannot establish Stage 2 prevalence in all adults.
 
 # Protection of human subjects
 
