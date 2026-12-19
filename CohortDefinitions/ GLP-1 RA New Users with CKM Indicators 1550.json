@@ -350,13 +350,13 @@
                     },
                     "Unit": [
                       {
-                        "CONCEPT_CODE": "258808001",
-                        "CONCEPT_ID": 3194727,
-                        "CONCEPT_NAME": "Picogram/milliliter",
+                        "CONCEPT_CODE": "pg/mL",
+                        "CONCEPT_ID": 8845,
+                        "CONCEPT_NAME": "picogram per milliliter",
                         "DOMAIN_ID": "Unit",
                         "INVALID_REASON_CAPTION": "Unknown",
                         "STANDARD_CONCEPT_CAPTION": "Unknown",
-                        "VOCABULARY_ID": "Nebraska Lexicon"
+                        "VOCABULARY_ID": "UCUM"
                       }
                     ]
                   }
@@ -387,13 +387,13 @@
                     },
                     "Unit": [
                       {
-                        "CONCEPT_CODE": "258808001",
-                        "CONCEPT_ID": 3194727,
-                        "CONCEPT_NAME": "Picogram/milliliter",
+                        "CONCEPT_CODE": "pg/mL",
+                        "CONCEPT_ID": 8845,
+                        "CONCEPT_NAME": "picogram per milliliter",
                         "DOMAIN_ID": "Unit",
                         "INVALID_REASON_CAPTION": "Unknown",
                         "STANDARD_CONCEPT_CAPTION": "Unknown",
-                        "VOCABULARY_ID": "Nebraska Lexicon"
+                        "VOCABULARY_ID": "UCUM"
                       }
                     ]
                   }
