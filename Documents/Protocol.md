@@ -190,7 +190,7 @@ At GLP-1 RA initiation, we will estimate each patient’s probability of a recor
 | Confirmed death before AKI by day 90 | Competing death. For the binary risk of AKI before death by day 90, code as no AKI and report deaths separately. |
 | Observation ends early without AKI or known death | Unknown. Report separately and exclude from the primary binary model. Assess whether loss differs by baseline risk. |
 
-We propose penalized logistic regression using age, sex, prior AKI, kidney measurements, cardiovascular and metabolic diagnoses, medicines and healthcare use available before initiation. We will compare its predictions with the overall event rate in the training sample.
+We propose using penalized logistic regression to predict each patient’s risk of AKI within 90 days of GLP-1 RA initiation. Candidate predictors include demographic characteristics (age and sex), clinical history (prior AKI and cardiovascular and metabolic conditions), kidney function measurements, medication history, and healthcare utilization. Only information available before treatment initiation will be used. We will compare its predictions with the overall event rate in the training sample.
 
 Reserve a patient-level test set before model fitting. Within the training set, use cross-validation to select the penalty. Learn imputation values and scaling in each training fold, then refit on the full training set and evaluate once on the held-out patients [7]. Exclude records after initiation from all predictors.
 
