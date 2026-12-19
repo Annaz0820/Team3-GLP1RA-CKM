@@ -162,21 +162,6 @@
               "VOCABULARY_ID": "SNOMED"
             },
             "includeDescendants": true
-          },
-          {
-            "concept": {
-              "CONCEPT_CLASS_ID": "Disorder",
-              "CONCEPT_CODE": "22298006",
-              "CONCEPT_ID": 4329847,
-              "CONCEPT_NAME": "Myocardial infarction",
-              "DOMAIN_ID": "Condition",
-              "INVALID_REASON": "V",
-              "INVALID_REASON_CAPTION": "Valid",
-              "STANDARD_CONCEPT": "S",
-              "STANDARD_CONCEPT_CAPTION": "Standard",
-              "VOCABULARY_ID": "SNOMED"
-            },
-            "includeDescendants": true
           }
         ]
       }
