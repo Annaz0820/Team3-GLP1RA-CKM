@@ -10,8 +10,8 @@
 | UACR | — | 3034485 | 9318-7 |
 
 An em dash indicates that the ATLAS concept set ID has not yet been verified.
-## CKM Stage 2 in adults with T2D
+## CKM Stage 4 clinical CVD
+[
 
-The shared Stage 2 definition will also consider adults without T2D who have hypertension, hypertriglyceridemia, metabolic syndrome or moderate-to-high-risk CKD. The team will select a common staging date, assign the highest supported stage and flag incomplete assessments. See [CKM staging](../Documents/Protocol.md#ckm-staging).
 
 See [Cohort Definitions](../CohortDefinitions/) for the Q1–Q3 cohort files.
