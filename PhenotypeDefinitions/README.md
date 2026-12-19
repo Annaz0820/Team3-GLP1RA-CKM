@@ -1,4 +1,4 @@
-## CKM Stage 3 Measurement Concept Sets
+## Concept Sets
 
 | Measurement | ATLAS Concept Set ID | OMOP Concept ID | LOINC |
 |---|---:|---:|---|
