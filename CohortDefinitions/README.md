@@ -4,13 +4,13 @@
 
 ## CKM staging
 
-The stage cohorts use a visit as the index event. The [analysis plan](../Documents/Protocol.md#ckm-staging) calls for staging at treatment initiation. Check each person's evidence at that common date before assigning a stage. A person may meet different stage definitions at different visits.
+Stage 2 uses a type 2 diabetes diagnosis as the entry event. Stages 4a and 4b use visits. All three require age 18 or older and at least 365 days of prior observation. The [analysis plan](../Documents/Protocol.md#ckm-staging) calls for staging at treatment initiation. Check each person's evidence at that common date before assigning a stage. A person may meet different stage definitions at different visits.
 
 | Stage | ATLAS export | Entry and classification |
 |---|---|---|
-| 2 | [1552](CKM_Stage_2_1552.json) | Preliminary screen in adults with documented type 2 diabetes. Excludes evidence of higher-stage disease. Coverage beyond diabetes remains under review. |
+| 2 | [1552](CKM_Stage_2_1552.json) | Preliminary screen in adults with documented type 2 diabetes. Excludes evidence of higher-stage disease. Coverage of adults without type 2 diabetes remains under review. |
 | 3 | Pending | [Measurement concept sets](../PhenotypeDefinitions/README.md) are available. A standalone stage 3 cohort is pending. |
-| 4a | [1554](CKM_Stage_4a_1554.json) | Adult visit with clinical cardiovascular disease (CVD) history, CKM risk factors, documented kidney function and no qualifying evidence of chronic kidney failure. |
+| 4a | [1554](CKM_Stage_4a_1554.json) | Adult visit with clinical cardiovascular disease (CVD) history, CKM risk factors, no qualifying evidence of chronic kidney failure and at least one eGFR ≥15 mL/min/1.73 m² with no value below 15 in the 90 days before or on the visit date. |
 | 4b | [1553](CKM_Stage_4b_1553.json) | Adult visit with clinical CVD history and evidence of chronic kidney failure. |
 
 Stages 4a and 4b have been generated in ATLAS. Formal evaluation is pending. Review the embedded CVD codes, repeated kidney measurements, dialysis timing and missing data before interpreting counts.
