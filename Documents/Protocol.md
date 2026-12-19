@@ -81,7 +81,7 @@ Q1 describes treatment pathways, Q2 compares new users of active treatments, and
 |---|---|---|
 | Q1 | First eligible GLP-1 RA record in adults with T2D and CKM stages 2–4. Report stages 2–3 separately pending scope review. | Examine other therapies from day −365 through day 365. |
 | Q2 | First eligible start of either class after 365 days free of both. Require documented T2D, which itself meets a stage 2 metabolic criterion. Exclude same-day dual starts and index-day MI or stroke. | Days 1–365, retaining the initial group after switching or discontinuation. |
-| Q3 | First eligible GLP-1 RA start after 365 days without this class in adults with CKM stages 1–4. Exclude active AKI at initiation. | Days 1–90. |
+| Q3 | First eligible GLP-1 RA start after 90 days without this class in adults with CKM stages 1–4. Exclude active AKI at initiation. | Days 1–90. |
 
 Observation ends at loss of recorded follow-up or database cutoff. For Q2 and Q3, follow-up also ends at the first qualifying event or death. We will assess death as a competing event when it falls outside the endpoint and is reliably captured.
 
